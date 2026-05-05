@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACAH 在宅急症照護資訊站</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap');
+        body { font-family: 'Noto Sans TC', sans-serif; background-color: #f8fafc; }
+        .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e40af 100%); }
+        .card-hover:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body>
+
+    <header class="gradient-bg text-white py-16 px-4 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">在宅急症照護試辦計畫 (ACAH)</h1>
+        <p class="text-xl text-blue-100">讓家成為病房，提供住院等級的急性醫療</p>
+        <div class="mt-8 inline-block bg-white text-blue-800 px-6 py-2 rounded-full font-semibold shadow-lg">
+            2026 智慧醫療科技應用版
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        
+        <section class="mb-16">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold text-slate-800 mb-6 border-l-8 border-blue-600 pl-4">什麼是 ACAH / HAH？</h2>
+                    <p class="text-slate-600 leading-relaxed mb-4">
+                        <b>ACAH (Acute Care at Home)</b> 是台灣健保署推動的正式計畫名稱，其核心概念源自國際通用的 <b>HAH (Hospital at Home)</b>。
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        不同於傳統居家醫療（換管、開藥），ACAH 針對的是<b>「急性發作」</b>，提供包含點滴抗生素、遠距即時監測等原本需住院才能執行的醫療行為。
+                    </p>
+                </div>
+                <div class="bg-blue-50 p-8 rounded-2xl shadow-inner border border-blue-100">
+                    <h3 class="text-xl font-bold text-blue-800 mb-4 text-center">適用三大感染症</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center bg-white p-4 rounded-lg shadow-sm">
+                            <i class="fas fa-lungs text-blue-500 text-2xl mr-4"></i>
+                            <span class="text-lg font-medium">肺炎 (Pneumonia)</span>
+                        </div>
+                        <div class="flex items-center bg-white p-4 rounded-lg shadow-sm">
+                            <i class="fas fa-mitten text-red-400 text-2xl mr-4"></i>
+                            <span class="text-lg font-medium">軟組織感染 (蜂窩性組織炎)</span>
+                        </div>
+                        <div class="flex items-center bg-white p-4 rounded-lg shadow-sm">
+                            <i class="fas fa-tint text-blue-400 text-2xl mr-4"></i>
+                            <span class="text-lg font-medium">尿路感染 (UTI)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="mb-16">
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-slate-800 mb-12">運作機制：虛擬病房的日常</h2>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-md card-hover border-t-4 border-blue-500">
+                    <div class="text-blue-500 text-3xl mb-4 font-bold">01</div>
+                    <h4 class="font-bold mb-2">個案收案</h4>
+                    <p class="text-sm text-slate-500">急診或居家端評估，符合條件並簽署同意書，立即返家。</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md card-hover border-t-4 border-blue-500">
+                    <div class="text-blue-500 text-3xl mb-4 font-bold">02</div>
+                    <h4 class="font-bold mb-2">設備部署</h4>
+                    <p class="text-sm text-slate-500">家中架設 AIoT 監測器，24 小時生理數據自動上傳雲端。</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md card-hover border-t-4 border-blue-500">
+                    <div class="text-blue-500 text-3xl mb-4 font-bold">03</div>
+                    <h4 class="font-bold mb-2">遠距/實地診療</h4>
+                    <p class="text-sm text-slate-500">醫師每日視訊看診，護理師到府施打抗生素與採檢。</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md card-hover border-t-4 border-blue-500">
+                    <div class="text-blue-500 text-3xl mb-4 font-bold">04</div>
+                    <h4 class="font-bold mb-2">康復結案</h4>
+                    <p class="text-sm text-slate-500">7-14 天療程結束，移除設備，轉回一般居家長照模式。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-slate-800 text-white p-10 rounded-3xl mb-16 shadow-2xl">
+            <h2 class="text-3xl font-bold mb-8 text-center">關鍵科技設備</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="text-center">
+                    <i class="fas fa-heartbeat text-4xl text-blue-400 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">AIoT 連續監控</h4>
+                    <p class="text-slate-400 text-sm">穿戴式血氧計、智慧心電圖貼片，異常數據即時預警。</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-microscope text-4xl text-green-400 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">POCT 行動檢驗</h4>
+                    <p class="text-slate-400 text-sm">床邊血液分析儀、行動超音波，現場 15 分鐘看報告。</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-syringe text-4xl text-purple-400 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">精準輸液系統</h4>
+                    <p class="text-slate-400 text-sm">智慧滴注泵，確保抗生素藥量與時間精確無誤。</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="text-3xl font-bold text-slate-800 mb-8">代表性參與醫院</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left bg-white rounded-xl shadow-sm">
+                    <thead>
+                        <tr class="bg-slate-100">
+                            <th class="p-4 rounded-tl-xl">區域</th>
+                            <th class="p-4">代表性主責醫院</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100">
+                        <tr>
+                            <td class="p-4 font-bold text-blue-700">北區</td>
+                            <td class="p-4">臺大、榮總、馬偕、北市聯醫、亞東、新光、長庚、桃醫</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 font-bold text-blue-700">中區</td>
+                            <td class="p-4">中榮、中國醫附醫、彰基</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 font-bold text-blue-700">南區</td>
+                            <td class="p-4">奇美 (標竿)、成大、高榮、高長</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="mt-4 text-sm text-slate-500 italic text-right">* 實際參與名冊以健保署最新公告為準</p>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-200 py-8 text-center text-slate-600">
+        <p>© 2026 台灣在宅急症照護資訊整理</p>
+    </footer>
+
+</body>
+</html>
